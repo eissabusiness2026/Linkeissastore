@@ -1,8 +1,0 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "com.eissastore.shifts",
-        "sha256_cert_fingerprints": ["3A:0D:CC:DC:EC:4F:C9:8A:DA:28:2E:8F:10:61:71:2C:41:86:A6:EE:30:D4:B8:82:0E:76:D4:72:DD:3F:B0:3D"]
-      }
-    }]
