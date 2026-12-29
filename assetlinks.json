@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.vercel.linkeissastore.twa",
+        "sha256_cert_fingerprints": ["DE:62:BE:ED:03:01:6A:6F:2E:74:37:2B:49:E9:7B:3A:22:A6:20:1D:7D:98:7E:76:C2:6E:FE:A5:0D:41:BF:6D"]
+      }
+    }]
